@@ -9,7 +9,6 @@ Dependencies:
     'frameworks/kconfigwidgets': '@latest-kf6'
     'frameworks/kcoreaddons': '@latest-kf6'
     'frameworks/ki18n': '@latest-kf6'
-    'frameworks/kwidgetsaddons': '@latest-kf6'
 
 Options:
  require-passing-tests-on: ['Linux', 'FreeBSD', 'Windows']
